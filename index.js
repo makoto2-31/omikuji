@@ -5,7 +5,7 @@ const app = express();
 app.use(express.static('public'));
 let nextResult = null;
 
-const port = 8000;
+const port = process.env.PORT || 8000;
 
 // おみくじの結果
 const fortunes = [
